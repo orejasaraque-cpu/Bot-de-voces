@@ -1,0 +1,6 @@
+{
+  "name": "VozStudio",
+  "description": "Estudio y bot de generación de voces personalizadas para guiones de YouTube con diseño vocal a medida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
